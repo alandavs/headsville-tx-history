@@ -1,0 +1,933 @@
+{
+ "images/hmdb_kimik_kiln_marker_1.jpg": {
+  "name": "hmdb_kimik_kiln_marker_1.jpg",
+  "w": 450,
+  "h": 800,
+  "tw": 315,
+  "th": 560
+ },
+ "images/hmdb_kimik_kiln_marker_2.jpg": {
+  "name": "hmdb_kimik_kiln_marker_2.jpg",
+  "w": 800,
+  "h": 450,
+  "tw": 560,
+  "th": 315
+ },
+ "images/hmdb_james_alfred_head_marker_1.jpg": {
+  "name": "hmdb_james_alfred_head_marker_1.jpg",
+  "w": 562,
+  "h": 799,
+  "tw": 394,
+  "th": 560
+ },
+ "images/hmdb_james_alfred_head_marker_2.jpg": {
+  "name": "hmdb_james_alfred_head_marker_2.jpg",
+  "w": 800,
+  "h": 600,
+  "tw": 560,
+  "th": 420
+ },
+ "images/hmdb_james_alfred_head_tombstone.jpg": {
+  "name": "hmdb_james_alfred_head_tombstone.jpg",
+  "w": 600,
+  "h": 800,
+  "tw": 420,
+  "th": 560
+ },
+ "images/hmdb_ebenezer_church_542.jpg": {
+  "name": "hmdb_ebenezer_church_542.jpg",
+  "w": 546,
+  "h": 799,
+  "tw": 383,
+  "th": 560
+ },
+ "images/hmdb_ebenezer_church_543.jpg": {
+  "name": "hmdb_ebenezer_church_543.jpg",
+  "w": 800,
+  "h": 600,
+  "tw": 560,
+  "th": 420
+ },
+ "images/hmdb_ebenezer_church_544.jpg": {
+  "name": "hmdb_ebenezer_church_544.jpg",
+  "w": 800,
+  "h": 600,
+  "tw": 560,
+  "th": 420
+ },
+ "images/hmdb_ebenezer_church_545.jpg": {
+  "name": "hmdb_ebenezer_church_545.jpg",
+  "w": 800,
+  "h": 600,
+  "tw": 560,
+  "th": 420
+ },
+ "images/hmdb_ebenezer_church_547.jpg": {
+  "name": "hmdb_ebenezer_church_547.jpg",
+  "w": 800,
+  "h": 600,
+  "tw": 560,
+  "th": 420
+ },
+ "images/hmdb_king_williams_cemetery_839.jpg": {
+  "name": "hmdb_king_williams_cemetery_839.jpg",
+  "w": 450,
+  "h": 800,
+  "tw": 315,
+  "th": 560
+ },
+ "images/hmdb_king_williams_cemetery_840.jpg": {
+  "name": "hmdb_king_williams_cemetery_840.jpg",
+  "w": 450,
+  "h": 800,
+  "tw": 315,
+  "th": 560
+ },
+ "images/hmdb_king_williams_cemetery_842.jpg": {
+  "name": "hmdb_king_williams_cemetery_842.jpg",
+  "w": 800,
+  "h": 450,
+  "tw": 560,
+  "th": 315
+ },
+ "images/hmdb_james_alfred_head_1962_marker_538.jpg": {
+  "name": "hmdb_james_alfred_head_1962_marker_538.jpg",
+  "w": 800,
+  "h": 600,
+  "tw": 560,
+  "th": 420
+ },
+ "images/hmdb_james_alfred_head_1962_marker_539.jpg": {
+  "name": "hmdb_james_alfred_head_1962_marker_539.jpg",
+  "w": 600,
+  "h": 800,
+  "tw": 420,
+  "th": 560
+ },
+ "images/hmdb_james_alfred_head_1962_marker_540.jpg": {
+  "name": "hmdb_james_alfred_head_1962_marker_540.jpg",
+  "w": 800,
+  "h": 600,
+  "tw": 560,
+  "th": 420
+ },
+ "images/findagrave_ebenezer_CEM47046118_125327392785.jpg": {
+  "name": "findagrave_ebenezer_CEM47046118_125327392785.jpg",
+  "w": 800,
+  "h": 599,
+  "tw": 560,
+  "th": 419
+ },
+ "images/findagrave_ebenezer_CEM47275507_127543540702.jpg": {
+  "name": "findagrave_ebenezer_CEM47275507_127543540702.jpg",
+  "w": 480,
+  "h": 640,
+  "tw": 420,
+  "th": 560
+ },
+ "images/findagrave_ebenezer_CEM2610351_1461126047.jpg": {
+  "name": "findagrave_ebenezer_CEM2610351_1461126047.jpg",
+  "w": 250,
+  "h": 187,
+  "tw": 250,
+  "th": 187
+ },
+ "images/findagrave_ebenezer_CEM2610351_1461126026.jpg": {
+  "name": "findagrave_ebenezer_CEM2610351_1461126026.jpg",
+  "w": 768,
+  "h": 1024,
+  "tw": 420,
+  "th": 560
+ },
+ "images/findagrave_ebenezer_CEM46553367_123742944485.jpg": {
+  "name": "findagrave_ebenezer_CEM46553367_123742944485.jpg",
+  "w": 400,
+  "h": 300,
+  "tw": 400,
+  "th": 300
+ },
+ "images/findagrave_ebenezer_CEM46859565_121786709014.jpg": {
+  "name": "findagrave_ebenezer_CEM46859565_121786709014.jpg",
+  "w": 600,
+  "h": 450,
+  "tw": 560,
+  "th": 420
+ },
+ "images/findagrave_king_williams_CEM2298157_1627912644.jpg": {
+  "name": "findagrave_king_williams_CEM2298157_1627912644.jpg",
+  "w": 1024,
+  "h": 715,
+  "tw": 560,
+  "th": 391
+ },
+ "images/findagrave_king_williams_CEM46553367_123742734517.jpg": {
+  "name": "findagrave_king_williams_CEM46553367_123742734517.jpg",
+  "w": 400,
+  "h": 300,
+  "tw": 400,
+  "th": 300
+ },
+ "images/findagrave_king_williams_CEM46553367_123742710475.jpg": {
+  "name": "findagrave_king_williams_CEM46553367_123742710475.jpg",
+  "w": 300,
+  "h": 400,
+  "tw": 300,
+  "th": 400
+ },
+ "images/basse2013_fig01_james_alfred_head_portrait_c1860.jpg": {
+  "name": "basse2013_fig01_james_alfred_head_portrait_c1860.jpg",
+  "w": 708,
+  "h": 952,
+  "tw": 416,
+  "th": 560
+ },
+ "images/basse2013_fig02_ebenezer_cemetery_grounds.jpg": {
+  "name": "basse2013_fig02_ebenezer_cemetery_grounds.jpg",
+  "w": 1430,
+  "h": 953,
+  "tw": 560,
+  "th": 373
+ },
+ "images/basse2013_fig03_nancy_ophelia_head_irwin.jpg": {
+  "name": "basse2013_fig03_nancy_ophelia_head_irwin.jpg",
+  "w": 219,
+  "h": 266,
+  "tw": 219,
+  "th": 266
+ },
+ "images/basse2013_fig04_rufus_b_bullard_headstone.jpg": {
+  "name": "basse2013_fig04_rufus_b_bullard_headstone.jpg",
+  "w": 1430,
+  "h": 1072,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig05_j_oscar_lown_headstone_relocated.jpg": {
+  "name": "basse2013_fig05_j_oscar_lown_headstone_relocated.jpg",
+  "w": 1430,
+  "h": 1072,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig06_head_cemetery_interment_map.jpg": {
+  "name": "basse2013_fig06_head_cemetery_interment_map.jpg",
+  "w": 585,
+  "h": 753,
+  "tw": 435,
+  "th": 560
+ },
+ "images/basse2013_fig07_brick_crypt_101.jpg": {
+  "name": "basse2013_fig07_brick_crypt_101.jpg",
+  "w": 1200,
+  "h": 1600,
+  "tw": 420,
+  "th": 560
+ },
+ "images/basse2013_fig08_m_mccoy_headstone.jpg": {
+  "name": "basse2013_fig08_m_mccoy_headstone.jpg",
+  "w": 1430,
+  "h": 1072,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig09_james_alfred_head_headstone.jpg": {
+  "name": "basse2013_fig09_james_alfred_head_headstone.jpg",
+  "w": 1430,
+  "h": 1072,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig10_isaiah_greer_headstone.jpg": {
+  "name": "basse2013_fig10_isaiah_greer_headstone.jpg",
+  "w": 1430,
+  "h": 1073,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig11_jt_head_headstone.jpg": {
+  "name": "basse2013_fig11_jt_head_headstone.jpg",
+  "w": 1430,
+  "h": 1072,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig12_james_f_william_a_head_headstone.jpg": {
+  "name": "basse2013_fig12_james_f_william_a_head_headstone.jpg",
+  "w": 1430,
+  "h": 1073,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig13_susan_seale_headstone.jpg": {
+  "name": "basse2013_fig13_susan_seale_headstone.jpg",
+  "w": 1200,
+  "h": 1600,
+  "tw": 420,
+  "th": 560
+ },
+ "images/basse2013_fig14_a_jackson_seale_headstone.jpg": {
+  "name": "basse2013_fig14_a_jackson_seale_headstone.jpg",
+  "w": 1200,
+  "h": 1600,
+  "tw": 420,
+  "th": 560
+ },
+ "images/basse2013_fig15_j_walter_l_oscar_seale_headstone.jpg": {
+  "name": "basse2013_fig15_j_walter_l_oscar_seale_headstone.jpg",
+  "w": 1430,
+  "h": 1072,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_fig16_silicified_wood_grave_marker.jpg": {
+  "name": "basse2013_fig16_silicified_wood_grave_marker.jpg",
+  "w": 1430,
+  "h": 1072,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2013_illus01_elenza_bird_headstone.jpg": {
+  "name": "basse2013_illus01_elenza_bird_headstone.jpg",
+  "w": 1280,
+  "h": 1024,
+  "tw": 560,
+  "th": 448
+ },
+ "images/basse2013_fig17_jd_bailey_headstone.jpg": {
+  "name": "basse2013_fig17_jd_bailey_headstone.jpg",
+  "w": 735,
+  "h": 1150,
+  "tw": 358,
+  "th": 560
+ },
+ "images/basse2013_fig18_fp_wright_grave_marker.jpg": {
+  "name": "basse2013_fig18_fp_wright_grave_marker.jpg",
+  "w": 943,
+  "h": 854,
+  "tw": 560,
+  "th": 507
+ },
+ "images/basse2013_fig19_historic_iris_grave_jol.jpg": {
+  "name": "basse2013_fig19_historic_iris_grave_jol.jpg",
+  "w": 1600,
+  "h": 1200,
+  "tw": 560,
+  "th": 420
+ },
+ "maps/atkins2011_fig01_project_setting_kosse_mine_41RT413.jpg": {
+  "name": "atkins2011_fig01_project_setting_kosse_mine_41RT413.jpg",
+  "w": 1716,
+  "h": 2244,
+  "tw": 428,
+  "th": 560
+ },
+ "maps/atkins2011_fig02_regional_potteries_headsville_kimik_kiln.jpg": {
+  "name": "atkins2011_fig02_regional_potteries_headsville_kimik_kiln.jpg",
+  "w": 1714,
+  "h": 2244,
+  "tw": 428,
+  "th": 560
+ },
+ "maps/atkins2011_fig75_site_41RT413_plan_map.jpg": {
+  "name": "atkins2011_fig75_site_41RT413_plan_map.jpg",
+  "w": 2228,
+  "h": 1691,
+  "tw": 560,
+  "th": 425
+ },
+ "maps/atkins2011_fig77_41RT413_feature4_dipping_vat.jpg": {
+  "name": "atkins2011_fig77_41RT413_feature4_dipping_vat.jpg",
+  "w": 1692,
+  "h": 2227,
+  "tw": 425,
+  "th": 560
+ },
+ "maps/atkins2011_fig81_41RT413_feature1_gin_foundation.jpg": {
+  "name": "atkins2011_fig81_41RT413_feature1_gin_foundation.jpg",
+  "w": 1710,
+  "h": 2241,
+  "tw": 427,
+  "th": 560
+ },
+ "maps/basse2019_fig1-1_head_adams_cemetery_locations_map.jpg": {
+  "name": "basse2019_fig1-1_head_adams_cemetery_locations_map.jpg",
+  "w": 1445,
+  "h": 1870,
+  "tw": 433,
+  "th": 560
+ },
+ "maps/basse2019_fig3-4_head_cemetery_interment_map.jpg": {
+  "name": "basse2019_fig3-4_head_cemetery_interment_map.jpg",
+  "w": 1445,
+  "h": 1870,
+  "tw": 433,
+  "th": 560
+ },
+ "maps/basse2019_fig3-5_adams_cemetery_interment_map.jpg": {
+  "name": "basse2019_fig3-5_adams_cemetery_interment_map.jpg",
+  "w": 1445,
+  "h": 1870,
+  "tw": 433,
+  "th": 560
+ },
+ "images/basse2019_fig3-1_james_alfred_head_c1860.jpg": {
+  "name": "basse2019_fig3-1_james_alfred_head_c1860.jpg",
+  "w": 708,
+  "h": 950,
+  "tw": 417,
+  "th": 560
+ },
+ "images/basse2019_fig3-2_ebenezer_church_cemetery_2016.jpg": {
+  "name": "basse2019_fig3-2_ebenezer_church_cemetery_2016.jpg",
+  "w": 1320,
+  "h": 880,
+  "tw": 560,
+  "th": 373
+ },
+ "images/basse2019_fig4-6_rufus_b_hunt_headsville_1882.jpg": {
+  "name": "basse2019_fig4-6_rufus_b_hunt_headsville_1882.jpg",
+  "w": 250,
+  "h": 343,
+  "tw": 250,
+  "th": 343
+ },
+ "images/basse2019_fig4-9_mary_catherine_scott_hunt_children_c1893.jpg": {
+  "name": "basse2019_fig4-9_mary_catherine_scott_hunt_children_c1893.jpg",
+  "w": 398,
+  "h": 529,
+  "tw": 398,
+  "th": 529
+ },
+ "images/basse2019_fig6-3_safety_pin_head_cemetery.jpg": {
+  "name": "basse2019_fig6-3_safety_pin_head_cemetery.jpg",
+  "w": 714,
+  "h": 793,
+  "tw": 504,
+  "th": 560
+ },
+ "images/basse2019_fig6-4_hook_eye_burial3.jpg": {
+  "name": "basse2019_fig6-4_hook_eye_burial3.jpg",
+  "w": 1320,
+  "h": 990,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2019_fig6-5_shoe_head_burial57.jpg": {
+  "name": "basse2019_fig6-5_shoe_head_burial57.jpg",
+  "w": 1600,
+  "h": 1200,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2019_fig6-6_back_comb_head_burial30.jpg": {
+  "name": "basse2019_fig6-6_back_comb_head_burial30.jpg",
+  "w": 1203,
+  "h": 902,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2019_fig6-7_engraved_comb_cc_bethel.jpg": {
+  "name": "basse2019_fig6-7_engraved_comb_cc_bethel.jpg",
+  "w": 1317,
+  "h": 877,
+  "tw": 560,
+  "th": 373
+ },
+ "images/basse2019_fig6-8_hair_pin_head_burial92.jpg": {
+  "name": "basse2019_fig6-8_hair_pin_head_burial92.jpg",
+  "w": 1435,
+  "h": 1077,
+  "tw": 560,
+  "th": 420
+ },
+ "images/basse2019_fig6-9_rings_head_burials30_60.jpg": {
+  "name": "basse2019_fig6-9_rings_head_burials30_60.jpg",
+  "w": 736,
+  "h": 491,
+  "tw": 560,
+  "th": 374
+ },
+ "images/basse2019_fig7-5_james_richard_head_family_c1879.jpg": {
+  "name": "basse2019_fig7-5_james_richard_head_family_c1879.jpg",
+  "w": 1089,
+  "h": 1346,
+  "tw": 453,
+  "th": 560
+ },
+ "images/basse2019_fig7-6_james_richard_head_family_c1885.jpg": {
+  "name": "basse2019_fig7-6_james_richard_head_family_c1885.jpg",
+  "w": 1016,
+  "h": 1346,
+  "tw": 423,
+  "th": 560
+ },
+ "maps/portal_texas_almanac_1872_p123_post_offices.jpg": {
+  "name": "portal_texas_almanac_1872_p123_post_offices.jpg",
+  "w": 1500,
+  "h": 2175,
+  "tw": 386,
+  "th": 560
+ },
+ "maps/TX_Oletha_114838_1966_24000_geo.pdf": {
+  "name": "TX_Oletha_114838_1966_24000_geo.jpg",
+  "w": 2225,
+  "h": 2600,
+  "tw": 479,
+  "th": 560
+ },
+ "maps/TX_Oletha_114837_1966_24000_geo.pdf": {
+  "name": "TX_Oletha_114837_1966_24000_geo.jpg",
+  "w": 2225,
+  "h": 2600,
+  "tw": 479,
+  "th": 560
+ },
+ "maps/TX_Kosse_East_110072_1966_24000_geo.pdf": {
+  "name": "TX_Kosse_East_110072_1966_24000_geo.jpg",
+  "w": 2227,
+  "h": 2600,
+  "tw": 480,
+  "th": 560
+ },
+ "maps/TX_Kosse_East_110073_1966_24000_geo.pdf": {
+  "name": "TX_Kosse_East_110073_1966_24000_geo.jpg",
+  "w": 2227,
+  "h": 2600,
+  "tw": 480,
+  "th": 560
+ },
+ "maps/TX_Marlin_118119_1985_100000_geo.pdf": {
+  "name": "TX_Marlin_118119_1985_100000_geo.jpg",
+  "w": 2600,
+  "h": 1433,
+  "tw": 560,
+  "th": 309
+ },
+ "maps/TX_Waco_116943_1954_250000_geo.pdf": {
+  "name": "TX_Waco_116943_1954_250000_geo.jpg",
+  "w": 2600,
+  "h": 1792,
+  "tw": 560,
+  "th": 386
+ },
+ "maps/TX_Oletha_20100319_TM_geo.pdf": {
+  "name": "TX_Oletha_20100319_TM_geo.jpg",
+  "w": 2040,
+  "h": 2600,
+  "tw": 439,
+  "th": 560
+ },
+ "maps/TX_Oletha_20220801_TM_geo.pdf": {
+  "name": "TX_Oletha_20220801_TM_geo.jpg",
+  "w": 2152,
+  "h": 2600,
+  "tw": 464,
+  "th": 560
+ },
+ "maps/crop_oletha_1966a_headsville.png": {
+  "name": "crop_oletha_1966a_headsville.jpg",
+  "w": 1786,
+  "h": 2462,
+  "tw": 406,
+  "th": 560
+ },
+ "maps/crop_oletha_1966b_headsville.png": {
+  "name": "crop_oletha_1966b_headsville.jpg",
+  "w": 1776,
+  "h": 2462,
+  "tw": 404,
+  "th": 560
+ },
+ "maps/crop_kosse_east_1966_headsville.png": {
+  "name": "crop_kosse_east_1966_headsville.jpg",
+  "w": 1742,
+  "h": 2462,
+  "tw": 396,
+  "th": 560
+ },
+ "maps/crop_marlin_1985_100k_headsville.png": {
+  "name": "crop_marlin_1985_100k_headsville.jpg",
+  "w": 1891,
+  "h": 1891,
+  "tw": 560,
+  "th": 560
+ },
+ "maps/crop_waco_1954_250k_headsville.png": {
+  "name": "crop_waco_1954_250k_headsville.jpg",
+  "w": 2363,
+  "h": 2363,
+  "tw": 560,
+  "th": 560
+ },
+ "maps/crop_ustopo_oletha_2022_headsville.png": {
+  "name": "crop_ustopo_oletha_2022_headsville.jpg",
+  "w": 1712,
+  "h": 2002,
+  "tw": 479,
+  "th": 560
+ },
+ "maps/aerial_usgs_headsville_close.jpg": {
+  "name": "aerial_usgs_headsville_close.jpg",
+  "w": 2000,
+  "h": 2000,
+  "tw": 560,
+  "th": 560
+ },
+ "maps/aerial_usgs_headsville_wide.jpg": {
+  "name": "aerial_usgs_headsville_wide.jpg",
+  "w": 2000,
+  "h": 2000,
+  "tw": 560,
+  "th": 560
+ },
+ "maps/aerial_usgs_headsville_region_kosse_mine.jpg": {
+  "name": "aerial_usgs_headsville_region_kosse_mine.jpg",
+  "w": 2000,
+  "h": 2000,
+  "tw": 560,
+  "th": 560
+ },
+ "maps/loc_glo_robertson_co_1889_50pct.jpg": {
+  "name": "loc_glo_robertson_co_1889_50pct.jpg",
+  "w": 3814,
+  "h": 4200,
+  "tw": 509,
+  "th": 560
+ },
+ "maps/crop_loc_glo_robertson_1889_NE_corner.jpg": {
+  "name": "crop_loc_glo_robertson_1889_NE_corner.jpg",
+  "w": 1680,
+  "h": 1020,
+  "tw": 560,
+  "th": 340
+ },
+ "maps/crop_loc_glo_robertson_1889_jarrett_young_survey.jpg": {
+  "name": "crop_loc_glo_robertson_1889_jarrett_young_survey.jpg",
+  "w": 1100,
+  "h": 1000,
+  "tw": 560,
+  "th": 509
+ },
+ "maps/tslac_map04981.jpg": {
+  "name": "tslac_map04981.jpg",
+  "w": 4200,
+  "h": 3095,
+  "tw": 560,
+  "th": 413
+ },
+ "maps/tslac_map05278.jpg": {
+  "name": "tslac_map05278.jpg",
+  "w": 4200,
+  "h": 3114,
+  "tw": 560,
+  "th": 415
+ },
+ "maps/tslac_map05637.jpg": {
+  "name": "tslac_map05637.jpg",
+  "w": 4200,
+  "h": 3109,
+  "tw": 560,
+  "th": 415
+ },
+ "maps/tslac_map03931.jpg": {
+  "name": "tslac_map03931.jpg",
+  "w": 3363,
+  "h": 4200,
+  "tw": 448,
+  "th": 560
+ },
+ "maps/tslac_map04931.jpg": {
+  "name": "tslac_map04931.jpg",
+  "w": 4200,
+  "h": 3092,
+  "tw": 560,
+  "th": 412
+ },
+ "maps/tslac_map05218.jpg": {
+  "name": "tslac_map05218.jpg",
+  "w": 4200,
+  "h": 3074,
+  "tw": 560,
+  "th": 410
+ },
+ "maps/tslac_map05567.jpg": {
+  "name": "tslac_map05567.jpg",
+  "w": 4200,
+  "h": 3113,
+  "tw": 560,
+  "th": 415
+ },
+ "maps/crop_tslac_robertson_highway_1936rev1940_headsville.jpg": {
+  "name": "crop_tslac_robertson_highway_1936rev1940_headsville.jpg",
+  "w": 1900,
+  "h": 1200,
+  "tw": 560,
+  "th": 354
+ },
+ "maps/crop_tslac_robertson_highway_1961_headsville.jpg": {
+  "name": "crop_tslac_robertson_highway_1961_headsville.jpg",
+  "w": 2600,
+  "h": 1393,
+  "tw": 560,
+  "th": 300
+ },
+ "maps/crop_tslac_robertson_highway_1972_headsville.jpg": {
+  "name": "crop_tslac_robertson_highway_1972_headsville.jpg",
+  "w": 2600,
+  "h": 1393,
+  "tw": 560,
+  "th": 300
+ },
+ "maps/crop_tslac_soil_map_robertson_1907_headsville.jpg": {
+  "name": "crop_tslac_soil_map_robertson_1907_headsville.jpg",
+  "w": 2400,
+  "h": 1900,
+  "tw": 560,
+  "th": 443
+ },
+ "maps/crop_tslac_soil_map_robertson_1907_NE_region.jpg": {
+  "name": "crop_tslac_soil_map_robertson_1907_NE_region.jpg",
+  "w": 2600,
+  "h": 1998,
+  "tw": 560,
+  "th": 430
+ },
+ "maps/crop_tslac_limestone_highway_1936rev1940_SE.jpg": {
+  "name": "crop_tslac_limestone_highway_1936rev1940_SE.jpg",
+  "w": 1400,
+  "h": 1000,
+  "tw": 560,
+  "th": 400
+ },
+ "maps/robertson_county_roads_precincts_2022.pdf": {
+  "name": "robertson_county_roads_precincts_2022.jpg",
+  "w": 2128,
+  "h": 2600,
+  "tw": 458,
+  "th": 560
+ },
+ "maps/crop_robertson_county_road_map_2022_headsville.png": {
+  "name": "crop_robertson_county_road_map_2022_headsville.jpg",
+  "w": 1945,
+  "h": 1528,
+  "tw": 560,
+  "th": 440
+ },
+ "articles/newspapers/ca_1890-04-03_sn86089443.jpg": {
+  "name": "ca_1890-04-03_sn86089443.jpg",
+  "w": 1955,
+  "h": 2800,
+  "tw": 391,
+  "th": 560
+ },
+ "articles/newspapers/ca_1887-02-01_sn86064205.jpg": {
+  "name": "ca_1887-02-01_sn86064205.jpg",
+  "w": 1902,
+  "h": 2800,
+  "tw": 380,
+  "th": 560
+ },
+ "articles/newspapers/ca_1900-01-21_sn86071197.jpg": {
+  "name": "ca_1900-01-21_sn86071197.jpg",
+  "w": 2124,
+  "h": 2800,
+  "tw": 425,
+  "th": 560
+ },
+ "articles/newspapers/ca_1891-04-23_sn86089443.jpg": {
+  "name": "ca_1891-04-23_sn86089443.jpg",
+  "w": 1869,
+  "h": 2800,
+  "tw": 374,
+  "th": 560
+ },
+ "articles/newspapers/ca_1891-10-23_sn86071158.jpg": {
+  "name": "ca_1891-10-23_sn86071158.jpg",
+  "w": 2094,
+  "h": 2800,
+  "tw": 419,
+  "th": 560
+ },
+ "articles/newspapers/ca_1890-05-01_sn86088529.jpg": {
+  "name": "ca_1890-05-01_sn86088529.jpg",
+  "w": 2057,
+  "h": 2800,
+  "tw": 411,
+  "th": 560
+ },
+ "articles/newspapers/ca_1888-03-06_sn86064205.jpg": {
+  "name": "ca_1888-03-06_sn86064205.jpg",
+  "w": 1865,
+  "h": 2800,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/newspapers/ca_1887-07-23_sn86064205.jpg": {
+  "name": "ca_1887-07-23_sn86064205.jpg",
+  "w": 1844,
+  "h": 2800,
+  "tw": 369,
+  "th": 560
+ },
+ "articles/newspapers/ca_1881-09-01_sn83025733.jpg": {
+  "name": "ca_1881-09-01_sn83025733.jpg",
+  "w": 1810,
+  "h": 2800,
+  "tw": 362,
+  "th": 560
+ },
+ "articles/newspapers/ca_1899-04-03_sn86071197.jpg": {
+  "name": "ca_1899-04-03_sn86071197.jpg",
+  "w": 2139,
+  "h": 2800,
+  "tw": 428,
+  "th": 560
+ },
+ "articles/newspapers/ca_1883-06-07_sn86088296.jpg": {
+  "name": "ca_1883-06-07_sn86088296.jpg",
+  "w": 2227,
+  "h": 2800,
+  "tw": 445,
+  "th": 560
+ },
+ "articles/newspapers/ca_1883-05-24_sn86088296.jpg": {
+  "name": "ca_1883-05-24_sn86088296.jpg",
+  "w": 2239,
+  "h": 2800,
+  "tw": 448,
+  "th": 560
+ },
+ "articles/newspapers/ca_1891-11-22_sn86071158.jpg": {
+  "name": "ca_1891-11-22_sn86071158.jpg",
+  "w": 2068,
+  "h": 2732,
+  "tw": 424,
+  "th": 560
+ },
+ "articles/newspapers/ca_1886-02-25_sn86088296.jpg": {
+  "name": "ca_1886-02-25_sn86088296.jpg",
+  "w": 1874,
+  "h": 2800,
+  "tw": 375,
+  "th": 560
+ },
+ "articles/newspapers/ca_1901-11-29_sn86071197.jpg": {
+  "name": "ca_1901-11-29_sn86071197.jpg",
+  "w": 2097,
+  "h": 2728,
+  "tw": 430,
+  "th": 560
+ },
+ "articles/newspapers/ca_1899-05-15_sn86071197.jpg": {
+  "name": "ca_1899-05-15_sn86071197.jpg",
+  "w": 2033,
+  "h": 2712,
+  "tw": 420,
+  "th": 560
+ },
+ "articles/newspapers/ca_1883-09-27_sn86088296.jpg": {
+  "name": "ca_1883-09-27_sn86088296.jpg",
+  "w": 2249,
+  "h": 2800,
+  "tw": 450,
+  "th": 560
+ },
+ "articles/portal_gazetteer_of_texas_1904_p84.jpg": {
+  "name": "portal_gazetteer_of_texas_1904_p84.jpg",
+  "w": 1200,
+  "h": 1800,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/portal_texas_almanac_1996-97_p297.jpg": {
+  "name": "portal_texas_almanac_1996-97_p297.jpg",
+  "w": 1500,
+  "h": 2341,
+  "tw": 359,
+  "th": 560
+ },
+ "articles/patents/metapth170061_p1.jpg": {
+  "name": "metapth170061_p1.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth170061_p2.jpg": {
+  "name": "metapth170061_p2.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth170061_p3.jpg": {
+  "name": "metapth170061_p3.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth170061_p4.jpg": {
+  "name": "metapth170061_p4.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth171128_p1.jpg": {
+  "name": "metapth171128_p1.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth171128_p2.jpg": {
+  "name": "metapth171128_p2.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth171128_p3.jpg": {
+  "name": "metapth171128_p3.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth172683_p1.jpg": {
+  "name": "metapth172683_p1.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "articles/patents/metapth172683_p2.jpg": {
+  "name": "metapth172683_p2.jpg",
+  "w": 1500,
+  "h": 2250,
+  "tw": 373,
+  "th": 560
+ },
+ "maps/headsville_sites_and_roads_overlay.jpg": {
+  "name": "headsville_sites_and_roads_overlay.jpg",
+  "w": 2000,
+  "h": 1700,
+  "tw": 560,
+  "th": 476
+ },
+ "maps/crop_atkins2011_fig01_41RT413_area.jpg": {
+  "name": "crop_atkins2011_fig01_41RT413_area.jpg",
+  "w": 1000,
+  "h": 560,
+  "tw": 560,
+  "th": 314
+ },
+ "maps/crop_atkins2011_fig02_headsville_kimik.jpg": {
+  "name": "crop_atkins2011_fig02_headsville_kimik.jpg",
+  "w": 980,
+  "h": 510,
+  "tw": 560,
+  "th": 291
+ }
+}

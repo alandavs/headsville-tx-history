@@ -1,0 +1,861 @@
+{
+ "CORE_POINTS": [
+  {
+   "id": "gnis",
+   "name": "Headsville (GNIS 1379913)",
+   "precision": "Exact",
+   "kind": "town",
+   "lat": 31.26129,
+   "lon": -96.49581,
+   "x": 291.9,
+   "y": 307.1,
+   "access": "Public road junction (CR 477 & CR 462)",
+   "source": "USGS GNIS 1379913; TSHA; Texas Almanac",
+   "note": "Official townsite coordinates at the junction of CR 477 and Ebenezer Church Rd (CR 462), elev. ~470 ft."
+  },
+  {
+   "id": "ebenezer",
+   "name": "Ebenezer Church & Cemetery",
+   "precision": "Exact",
+   "kind": "cemetery",
+   "lat": 31.26866,
+   "lon": -96.50069,
+   "x": 243.1,
+   "y": 233.4,
+   "access": "Public cemetery / church grounds (CR 462)",
+   "source": "Find a Grave #734839; THC Atlas #5293001374",
+   "note": "0.6 mi NNW of GNIS point along CR 462; surviving church building, 783 memorials, and 2012-13 reburials."
+  },
+  {
+   "id": "headcem",
+   "name": "Head Cemetery (41RT409, removed)",
+   "precision": "Exact",
+   "kind": "cemetery",
+   "lat": 31.2719,
+   "lon": -96.4789,
+   "x": 461,
+   "y": 201,
+   "access": "Active / reclaimed Kosse Mine pit (closed)",
+   "source": "Find a Grave #4134; Basse 2013/2019",
+   "note": "Original Head family burial ground ~1.1 mi ENE of GNIS point; 114-122 graves relocated to Ebenezer in 2012-13."
+  },
+  {
+   "id": "kingwilliams",
+   "name": "King-Williams Cemetery",
+   "precision": "Exact",
+   "kind": "cemetery",
+   "lat": 31.28146,
+   "lon": -96.49991,
+   "x": 250.9,
+   "y": 105.4,
+   "access": "Roadside cemetery on SH 7",
+   "source": "Find a Grave #2298157; HMDB #156969",
+   "note": "Family cemetery of Bardin King (Ebenezer lay minister) and Headsville-area settlers, 8 mi E of Kosse on SH 7."
+  },
+  {
+   "id": "kimikmarker",
+   "name": "Kimik Kiln THC Marker #14038",
+   "precision": "Exact",
+   "kind": "marker",
+   "lat": 31.28135,
+   "lon": -96.49806,
+   "x": 269.4,
+   "y": 106.5,
+   "access": "Public roadside marker on SH 7",
+   "source": "THC Atlas #5507014038; HMDB #201961",
+   "note": "Highway marker placed east of CR 462 on SH 7; marker text notes Headsville lay 1.5 miles south."
+  },
+  {
+   "id": "rt413",
+   "name": "41RT413 (Gin/Mill, Store & Vat)",
+   "precision": "Approximate",
+   "kind": "crm",
+   "lat": 31.26376,
+   "lon": -96.48736,
+   "x": 376.4,
+   "y": 282.4,
+   "access": "Private / Kosse Mine permit area",
+   "source": "Atkins 2011 Fig. 1 & Fig. 75 (georeferenced)",
+   "note": "Along south edge of old CR 477 / Garrett Jett Rd, 120 m E of Willow Creek headwaters; NRHP-eligible."
+  },
+  {
+   "id": "lt198",
+   "name": "41LT198 (Kimik Kiln on Heads Creek)",
+   "precision": "Approximate",
+   "kind": "kiln",
+   "lat": 31.28273,
+   "lon": -96.48883,
+   "x": 361.7,
+   "y": 92.7,
+   "access": "Private / Kosse Mine permit area",
+   "source": "Atkins 2011 Fig. 2 (georeferenced)",
+   "note": "Lee Kimik's 1875-1883 stoneware kiln on Heads Creek N of SH 7, ~0.55 mi ENE of the SH 7 marker."
+  },
+  {
+   "id": "rt367",
+   "name": "41RT367 (Adams Cem. & Homestead)",
+   "precision": "Approximate",
+   "kind": "crm",
+   "lat": 31.28257,
+   "lon": -96.46742,
+   "x": 575.8,
+   "y": 94.3,
+   "access": "Private / Kosse Mine permit area (removed)",
+   "source": "Basse 2019 Fig. 1.1 (georeferenced)",
+   "note": "Terrace above tributary of Steele Creek in Robertson Co. N of SH 7; 11 burials moved to Ebenezer."
+  }
+ ],
+ "ROAD_PATHS": {
+  "sh7": [
+   "M 162.4,85.3 L 229.0,97.2 L 352.5,119.4 L 463.3,134.2 L 507.4,139.4 L 612.1,151.7 L 634.5,154.4 L 670.4,158.6 L 752.5,168.2"
+  ],
+  "cr477": [
+   "M 72.2,452.6 L 84.1,444.7 L 99.8,437.0 L 109.3,431.1 L 117.6,417.8 L 140.0,383.1 L 145.0,380.4 L 170.6,368.0 L 188.3,359.0 L 202.3,351.9 L 221.2,342.3 L 247.0,329.4 L 278.0,314.1 L 307.0,298.7 L 339.0,282.5"
+  ],
+  "cr477_hist": [
+   "M 339.0,282.5 L 536.4,183.8 L 625.5,153.3"
+  ],
+  "headsville_rd_ne": [
+   "M 625.5,153.3 L 667.9,143.5 L 717.4,131.2"
+  ],
+  "cr462": [
+   "M 290.2,307.6 L 288.4,304.7 L 284.3,297.0 L 282.2,292.8 L 277.2,284.1 L 266.6,264.7 L 260.2,251.6 L 258.0,246.3 L 255.9,236.3"
+  ],
+  "rd460ne": [
+   "M 339.0,282.5 L 350.9,299.1 L 365.1,320.0 L 385.5,349.8 L 404.3,377.5 L 433.9,420.9"
+  ],
+  "hildebrandt": [
+   "M 433.9,420.9 L 443.0,416.2 L 454.8,410.0 L 471.9,401.2 L 477.1,399.0 L 495.3,398.9"
+  ],
+  "tillman": [
+   "M 145.0,380.4 L 134.8,365.2 L 126.2,351.7 L 108.4,323.7 L 101.8,313.2"
+  ],
+  "fm2749": [
+   "M 162.4,85.3 L 172.6,34.6 L 145.1,-8.6"
+  ]
+ },
+ "ALL_MAPS": [
+  {
+   "year": "1889",
+   "title": "GLO Map of Robertson County (Jno. W. Maxey)",
+   "file": "maps/crop_loc_glo_robertson_1889_jarrett_young_survey.jpg",
+   "asset": "asset:map_1889_glo.jpg",
+   "note": "Shows the Jarrett Young survey (where E.E. Head and J.A. Head held land), A.D. Eason, C.C. Seal surveys, and county line.",
+   "url": "https://www.loc.gov/item/2012590077/"
+  },
+  {
+   "year": "1907",
+   "title": "USDA Bureau of Soils Map, Robertson County Sheet",
+   "file": "maps/crop_tslac_soil_map_robertson_1907_headsville.jpg",
+   "asset": "asset:map_1907_soil.jpg",
+   "note": "Explicitly labels 'Headsville' on the county line alongside Willow Creek, Bald Prairie, Seale, and Round Prairie (TSLAC #03931).",
+   "url": "https://www.tsl.texas.gov/apps/arc/maps/maplookup/03931"
+  },
+  {
+   "year": "1936/40",
+   "title": "TxDOT/TSLAC General Highway Map, Robertson Co.",
+   "file": "maps/crop_tslac_robertson_highway_1936rev1940_headsville.jpg",
+   "asset": "asset:map_1936_hwy.jpg",
+   "note": "Shows HEADSVILLE, Boone Prairie, Seale, Willow Creek, and Bald Prairie (TSLAC #04981; Limestone #04931 also saved).",
+   "url": "https://www.tsl.texas.gov/apps/arc/maps/maplookup/04981"
+  },
+  {
+   "year": "1954",
+   "title": "USGS 1:250,000 Waco Sheet (Regional Topo)",
+   "file": "maps/crop_waco_1954_250k_headsville.png",
+   "asset": "",
+   "note": "Georeferenced GeoPDF crop giving regional context between Bremond, Kosse, Groesbeck, and Marlin.",
+   "url": "https://apps.nationalmap.gov/downloader/"
+  },
+  {
+   "year": "1961",
+   "title": "TSLAC General Highway Map, Robertson Co.",
+   "file": "maps/crop_tslac_robertson_highway_1961_headsville.jpg",
+   "asset": "asset:map_1961_hwy.jpg",
+   "note": "Labels 'Headsville Community', Ebenezer, Willow Creek, and SH 7 (TSLAC #05278; Limestone #05218 also saved).",
+   "url": "https://www.tsl.texas.gov/apps/arc/maps/maplookup/05278"
+  },
+  {
+   "year": "1966",
+   "title": "USGS 7.5' Oletha Quadrangle Topo (2 printings + Kosse East)",
+   "file": "maps/crop_oletha_1966a_headsville.png",
+   "asset": "asset:map_1966_topo.png",
+   "note": "Labels 'Headsville' (476 ft), 'Ebenezer Cem', 'Head Cem', Willow Creek headwaters, and the pre-mine road network.",
+   "url": "https://apps.nationalmap.gov/downloader/"
+  },
+  {
+   "year": "1970-83",
+   "title": "Portal to Texas History Oletha 7.5' Quads (1970, 1982 DRG, 1983)",
+   "file": "Portal items metapth448541 / 107073 / 447392",
+   "asset": "",
+   "note": "Tagged under Headsville place record p03421 on The Portal to Texas History.",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth107073/"
+  },
+  {
+   "year": "1972",
+   "title": "TSLAC General Highway Map, Robertson Co.",
+   "file": "maps/crop_tslac_robertson_highway_1972_headsville.jpg",
+   "asset": "",
+   "note": "Labels 'Headsville Community', 'Head', and 'Ebenezer' (TSLAC #05637; Limestone #05567 also saved).",
+   "url": "https://www.tsl.texas.gov/apps/arc/maps/maplookup/05637"
+  },
+  {
+   "year": "1985",
+   "title": "USGS 1:100,000 Marlin Sheet",
+   "file": "maps/crop_marlin_1985_100k_headsville.png",
+   "asset": "",
+   "note": "Intermediate-scale USGS topo crop centered on Headsville (also Portal metapth458684 / 456998).",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth458684/"
+  },
+  {
+   "year": "2010-13",
+   "title": "USGS US Topo Oletha 2010 & Portal 2013",
+   "file": "maps/TX_Oletha_20100319_TM_geo.pdf",
+   "asset": "",
+   "note": "Early digital US Topo editions prior to the major southern mine pit expansion.",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth212513/"
+  },
+  {
+   "year": "2011",
+   "title": "Atkins 2011 Fig. 1 — Kosse Mine & Site 41RT413",
+   "file": "maps/crop_atkins2011_fig01_41RT413_area.jpg",
+   "asset": "asset:map_2011_fig01_41rt413.jpg",
+   "note": "Plots tested site 41RT413 right south of Garrett Jett Rd (CR 477) inside the Kosse Mine boundary.",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth839171/"
+  },
+  {
+   "year": "2011",
+   "title": "Atkins 2011 Fig. 2 — Regional Potteries & Kilns",
+   "file": "maps/atkins2011_fig02_regional_potteries_headsville_kimik_kiln.jpg",
+   "asset": "asset:map_2011_fig02_kilns.jpg",
+   "note": "Maps Headsville, Kimik Kiln (41LT198), clay quarry (41LT424), and kilns 41LT441, 41LT11, 41LT122, 41LT197.",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth839171/"
+  },
+  {
+   "year": "2011",
+   "title": "Atkins 2011 Fig. 75, 77 & 81 — 41RT413 Plan, Dipping Vat & Gin Foundation",
+   "file": "maps/atkins2011_fig75_site_41RT413_plan_map.jpg",
+   "asset": "asset:map_2011_fig75_plan.jpg",
+   "note": "Detailed excavation plan of 41RT413 bounded on the north by CR 477, showing Features 1-4.",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth839171/"
+  },
+  {
+   "year": "2013/19",
+   "title": "Basse 2013 Fig. 6 & Basse 2019 Figs. 1.1, 3.4, 3.5 — Cemeteries",
+   "file": "maps/basse2019_fig1-1_head_adams_cemetery_locations_map.jpg",
+   "asset": "",
+   "note": "Plots Ebenezer, Head, Adams, and King-Williams cemeteries plus detailed Head & Adams interment maps.",
+   "url": "https://repositories.lib.utexas.edu/items/7ba2a4cc-94cd-4bcf-8cd4-fb2dd431aeb2"
+  },
+  {
+   "year": "2022",
+   "title": "USGS US Topo Oletha 2022 (Imagery + Mine Pits)",
+   "file": "maps/crop_ustopo_oletha_2022_headsville.png",
+   "asset": "asset:map_2022_ustopo.png",
+   "note": "Modern aerial topo showing Headsville, CR 462, CR 477, Rd 460 NE, Hildebrandt Rd, and active Kosse Mine pits.",
+   "url": "https://apps.nationalmap.gov/downloader/"
+  },
+  {
+   "year": "2022",
+   "title": "Robertson County Roads & Precincts Map (Jan 2022)",
+   "file": "maps/crop_robertson_county_road_map_2022_headsville.png",
+   "asset": "asset:map_2022_county.png",
+   "note": "Shows 'HEADSVILLE' symbol, local Headsville Rd spurs, Mitchell Rd, Hildebrandt Rd, and closed gray road line.",
+   "url": "https://www.co.robertson.tx.us/"
+  },
+  {
+   "year": "2026",
+   "title": "USGS Imagery + TIGERweb Roads & CRM Sites Composite",
+   "file": "maps/headsville_sites_and_roads_overlay.jpg",
+   "asset": "asset:headsville_sites_overlay.jpg",
+   "note": "Synthesizes USGS aerials, US Census TIGERweb roads, exact GPS points, and georeferenced CRM site positions.",
+   "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer"
+  }
+ ],
+ "ALL_PHOTOS": [
+  {
+   "group": "Portraits & Family",
+   "caption": "James Alfred Head (1797-1872), portrait circa 1860 (courtesy Texas Ranger Museum, Waco) — Basse 2013 Fig. 1 / 2019 Fig. 3.1",
+   "file": "images/basse2013_fig01_james_alfred_head_portrait_c1860.jpg",
+   "asset": "asset:photo_ja_head_1860.jpg",
+   "source": "UT Austin Repository (Basse 2013)",
+   "url": "https://repositories.lib.utexas.edu/items/c3ab2dbe-d592-491a-bc30-a82f21a2b367"
+  },
+  {
+   "group": "Portraits & Family",
+   "caption": "Nancy Ophelia Head Irwin (daughter of J.A. Head, early settler at Head's Prairie) — Basse 2013 Fig. 3",
+   "file": "images/basse2013_fig03_nancy_ophelia_head_irwin.jpg",
+   "asset": "",
+   "source": "UT Austin Repository (Basse 2013)",
+   "url": "https://repositories.lib.utexas.edu/items/c3ab2dbe-d592-491a-bc30-a82f21a2b367"
+  },
+  {
+   "group": "Portraits & Family",
+   "caption": "Rufus B. Hunt, resident of Headsville, age ~30 in 1882 (d. 1901) — Basse 2019 Fig. 4.6",
+   "file": "images/basse2019_fig4-6_rufus_b_hunt_headsville_1882.jpg",
+   "asset": "asset:photo_rufus_hunt_1882.jpg",
+   "source": "UT Austin Repository (Basse 2019)",
+   "url": "https://repositories.lib.utexas.edu/items/7ba2a4cc-94cd-4bcf-8cd4-fb2dd431aeb2"
+  },
+  {
+   "group": "Portraits & Family",
+   "caption": "Mary Catherine Scott Hunt and children, Headsville, circa 1893 — Basse 2019 Fig. 4.9",
+   "file": "images/basse2019_fig4-9_mary_catherine_scott_hunt_children_c1893.jpg",
+   "asset": "asset:photo_hunt_family_1893.jpg",
+   "source": "UT Austin Repository (Basse 2019)",
+   "url": "https://repositories.lib.utexas.edu/items/7ba2a4cc-94cd-4bcf-8cd4-fb2dd431aeb2"
+  },
+  {
+   "group": "Portraits & Family",
+   "caption": "James Richard Head (son of J.A. Head) family portraits c. 1879 and c. 1885 (2 photos) — Basse 2019 Figs. 7.5 & 7.6",
+   "file": "images/basse2019_fig7-5_james_richard_head_family_c1879.jpg",
+   "asset": "",
+   "source": "UT Austin Repository (Basse 2019)",
+   "url": "https://repositories.lib.utexas.edu/items/7ba2a4cc-94cd-4bcf-8cd4-fb2dd431aeb2"
+  },
+  {
+   "group": "Church & Markers",
+   "caption": "Ebenezer Baptist Church building & cemetery grounds (5 HMDB photos + Basse 2013 Fig. 2 & 2019 Fig. 3.2)",
+   "file": "images/hmdb_ebenezer_church_544.jpg",
+   "asset": "asset:photo_ebenezer_church.jpg",
+   "source": "HMDB #293423",
+   "url": "https://www.hmdb.org/m.asp?m=293423"
+  },
+  {
+   "group": "Church & Markers",
+   "caption": "Ebenezer Baptist Church & Cemetery THC marker (1986), citing 'Head's Prairie and Headsville Communities'",
+   "file": "images/hmdb_ebenezer_church_542.jpg",
+   "asset": "asset:photo_ebenezer_marker.jpg",
+   "source": "HMDB #293423 / THC #1374",
+   "url": "https://www.hmdb.org/m.asp?m=293423"
+  },
+  {
+   "group": "Church & Markers",
+   "caption": "James Alfred Head 2014/2016 THC marker #18002 at Ebenezer Cemetery entrance (2 HMDB photos)",
+   "file": "images/hmdb_james_alfred_head_marker_1.jpg",
+   "asset": "asset:photo_head_marker_2014.jpg",
+   "source": "HMDB #293422 / THC #18002",
+   "url": "https://www.hmdb.org/m.asp?m=293422"
+  },
+  {
+   "group": "Church & Markers",
+   "caption": "James Alfred Head 1962 granite marker #10929 and tombstone at Ebenezer Cemetery (4 HMDB photos)",
+   "file": "images/hmdb_james_alfred_head_1962_marker_538.jpg",
+   "asset": "",
+   "source": "HMDB #293424 / THC #10929",
+   "url": "https://www.hmdb.org/m.asp?m=293424"
+  },
+  {
+   "group": "Church & Markers",
+   "caption": "Kimik Kiln THC marker #14038 (2007) on SH 7 east of CR 462 (2 HMDB photos)",
+   "file": "images/hmdb_kimik_kiln_marker_1.jpg",
+   "asset": "asset:photo_kimik_marker.jpg",
+   "source": "HMDB #201961 / THC #14038",
+   "url": "https://www.hmdb.org/m.asp?m=201961"
+  },
+  {
+   "group": "Church & Markers",
+   "caption": "King-Williams Cemetery & 2006 THC marker on SH 7, 8 mi E of Kosse (3 HMDB + 3 Find a Grave photos)",
+   "file": "images/hmdb_king_williams_cemetery_839.jpg",
+   "asset": "",
+   "source": "HMDB #156969 / Find a Grave #2298157",
+   "url": "https://www.hmdb.org/m.asp?m=156969"
+  },
+  {
+   "group": "Cemetery & Relocated Stones",
+   "caption": "Relocated headstone of James Alfred Head (d. 22 Sep 1872) — Basse 2013 Fig. 9",
+   "file": "images/basse2013_fig09_james_alfred_head_headstone.jpg",
+   "asset": "asset:photo_head_stone.jpg",
+   "source": "UT Austin Repository (Basse 2013)",
+   "url": "https://repositories.lib.utexas.edu/items/c3ab2dbe-d592-491a-bc30-a82f21a2b367"
+  },
+  {
+   "group": "Cemetery & Relocated Stones",
+   "caption": "Rufus B. Bullard (1829-1859), J. Oscar Lown, M. McCoy, Isaiah Greer, J.T. Head, Seale, and petrified wood markers (12 Basse 2013 figs.)",
+   "file": "images/basse2013_fig04_rufus_b_bullard_headstone.jpg",
+   "asset": "",
+   "source": "UT Austin Repository (Basse 2013)",
+   "url": "https://repositories.lib.utexas.edu/items/c3ab2dbe-d592-491a-bc30-a82f21a2b367"
+  },
+  {
+   "group": "Cemetery & Relocated Stones",
+   "caption": "Ebenezer (Headsville) Cemetery grounds & monuments (6 Find a Grave cemetery photos)",
+   "file": "images/findagrave_ebenezer_CEM47046118_125327392785.jpg",
+   "asset": "",
+   "source": "Find a Grave #734839",
+   "url": "https://www.findagrave.com/cemetery/734839/ebenezer-cemetery"
+  },
+  {
+   "group": "Excavated Artifacts",
+   "caption": "Coffin hardware (screws, tacks, handles, caplifters) & dress items (rings, combs, shoes, pins) from Head Cemetery (11 Basse figs.)",
+   "file": "images/basse2019_fig6-9_rings_head_burials30_60.jpg",
+   "asset": "",
+   "source": "UT Austin Repository (Basse 2013 & 2019)",
+   "url": "https://repositories.lib.utexas.edu/items/7ba2a4cc-94cd-4bcf-8cd4-fb2dd431aeb2"
+  }
+ ],
+ "NEWSPAPERS": [
+  {
+   "date": "1877-07-24",
+   "paper": "Dallas Daily Herald",
+   "term": "Heads Prairie",
+   "summary": "OCR mention of Heads Prairie in regional Texas news (image/OCR verification on LOC).",
+   "url": "https://www.loc.gov/collections/chronicling-america/?q=%22heads+prairie%22&fa=location_state:texas"
+  },
+  {
+   "date": "1881-09-01",
+   "paper": "Dallas Daily Herald (p. 15)",
+   "term": "Headsville",
+   "summary": "Texas militia roster lists Company H, Capt. J.H. Woods of Headsville, commanding the Head's Prairie Guards.",
+   "url": "https://www.loc.gov/resource/sn83025733/1881-09-01/ed-1/?sp=15"
+  },
+  {
+   "date": "1883-05-24",
+   "paper": "Austin Weekly Statesman (p. 4)",
+   "term": "Headsville",
+   "summary": "Post Office notice sets tri-weekly mail service from Franklin to Headsville on star route 31,316.",
+   "url": "https://www.loc.gov/resource/sn86088296/1883-05-24/ed-1/?sp=4"
+  },
+  {
+   "date": "1883-06-07",
+   "paper": "Austin Weekly Statesman (p. 8)",
+   "term": "Headsville",
+   "summary": "Route 31,316 schedule: mail leaves Franklin Mon/Wed/Fri at 6 a.m. and arrives at Headsville by noon.",
+   "url": "https://www.loc.gov/resource/sn86088296/1883-06-07/ed-1/?sp=8"
+  },
+  {
+   "date": "1883-09-27",
+   "paper": "Austin Weekly Statesman (p. 3)",
+   "term": "Head's Prairie",
+   "summary": "J.T. Young, prominent citizen on Head's Prairie 15 mi N of Franklin, died after his arm was caught in his cotton gin.",
+   "url": "https://www.loc.gov/resource/sn86088296/1883-09-27/ed-1/?sp=3"
+  },
+  {
+   "date": "1886-02-25",
+   "paper": "Austin Weekly Statesman (p. 3)",
+   "term": "Heads Prairie",
+   "summary": "1885 Texas Volunteer Guard roster again lists the Heads Prairie Guard under Capt. J.H. Woods near the Kosse Light Guard.",
+   "url": "https://www.loc.gov/resource/sn86088296/1886-02-25/ed-1/?sp=3"
+  },
+  {
+   "date": "1887-02-01",
+   "paper": "Fort Worth Daily Gazette (p. 3)",
+   "term": "Headsville",
+   "summary": "Reports excitement over a well dug near Headsville 'so full of petroleum as to be unfit for use' and rising land prices.",
+   "url": "https://www.loc.gov/resource/sn86064205/1887-02-01/ed-1/?sp=3"
+  },
+  {
+   "date": "1887-07-23",
+   "paper": "Fort Worth Daily Gazette (p. 4)",
+   "term": "Headsville",
+   "summary": "Pioneer Coal, Iron & Mining Co. reported experimenting on coal/mineral prospects near Headsville alongside Kosse rail news.",
+   "url": "https://www.loc.gov/resource/sn86064205/1887-07-23/ed-1/?sp=4"
+  },
+  {
+   "date": "1888-03-06",
+   "paper": "Fort Worth Daily Gazette (p. 5)",
+   "term": "Headsville",
+   "summary": "Federal pension roll grants a Mexican War survivor pension to William Rogers of Headsville.",
+   "url": "https://www.loc.gov/resource/sn86064205/1888-03-06/ed-1/?sp=5"
+  },
+  {
+   "date": "1890-04-03",
+   "paper": "Brenham Weekly Banner (p. 1)",
+   "term": "Headsville",
+   "summary": "Reports a murder near Headsville on March 24, 1890.",
+   "url": "https://www.loc.gov/resource/sn86089443/1890-04-03/ed-1/?sp=1"
+  },
+  {
+   "date": "1890-05-01",
+   "paper": "Fort Worth Weekly Gazette (p. 1)",
+   "term": "Headsville",
+   "summary": "Tabular list of Texas towns/residents naming 'Headsville Tex' (poor OCR; context unclear on page scan).",
+   "url": "https://www.loc.gov/resource/sn86088529/1890-05-01/ed-1/?sp=1"
+  },
+  {
+   "date": "1891-04-23",
+   "paper": "Brenham Weekly Banner (p. 5)",
+   "term": "Headsville",
+   "summary": "Lists Isaac P. Stem of Headsville, Robertson County (note modern Stem Ln nearby).",
+   "url": "https://www.loc.gov/resource/sn86089443/1891-04-23/ed-1/?sp=5"
+  },
+  {
+   "date": "1891-10-23",
+   "paper": "Fort Worth Gazette (p. 2)",
+   "term": "Headsville",
+   "summary": "Postal notice designates Headsville as a distributing post office connected to Franklin.",
+   "url": "https://www.loc.gov/resource/sn86071158/1891-10-23/ed-1/?sp=2"
+  },
+  {
+   "date": "1891-11-22",
+   "paper": "Fort Worth Gazette (p. 9)",
+   "term": "Heads Prairie",
+   "summary": "Horses and buggy stolen near Heads Prairie, Limestone County; thief captured at Clapp's Ferry on the Trinity River.",
+   "url": "https://www.loc.gov/resource/sn86071158/1891-11-22/ed-1/?sp=9"
+  },
+  {
+   "date": "1899-04-03",
+   "paper": "Houston Daily Post (p. 8)",
+   "term": "Headsville",
+   "summary": "Robertson County roster lists 'Headsville J L Brown' (matching postmaster John L. Brown).",
+   "url": "https://www.loc.gov/resource/sn86071197/1899-04-03/ed-1/?sp=8"
+  },
+  {
+   "date": "1899-05-15",
+   "paper": "Houston Daily Post (p. 3)",
+   "term": "Heads Prairie",
+   "summary": "Kosse dispatch (May 12): elder Donelson died at the home of his son Capt. Donelson on Heads Prairie.",
+   "url": "https://www.loc.gov/resource/sn86071197/1899-05-15/ed-1/?sp=3"
+  },
+  {
+   "date": "1900-01-21",
+   "paper": "Houston Daily Post (p. 4)",
+   "term": "Headsville",
+   "summary": "J.P. Truett of Headsville sold his store to Robertson & Williams of Kosse.",
+   "url": "https://www.loc.gov/resource/sn86071197/1900-01-21/ed-1/?sp=4"
+  },
+  {
+   "date": "1901-11-29",
+   "paper": "Houston Daily Post (p. 5)",
+   "term": "Heads Prairie",
+   "summary": "Kosse dispatch (Nov 25): R.B. Hunt died at his residence on Heads Prairie; long-time manager of the Kosse Alliance store.",
+   "url": "https://www.loc.gov/resource/sn86071197/1901-11-29/ed-1/?sp=5"
+  },
+  {
+   "date": "2005-05-19",
+   "paper": "Groesbeck Journal (p. 9)",
+   "term": "Headsville #65",
+   "summary": "Local school history table records community school 'Headsville #65' converting into High Prairie #24 (c. June 1893).",
+   "url": "https://grj.stparchive.com/Archive/GRJ/GRJ05192005p09.php"
+  }
+ ],
+ "POSTMASTERS": [
+  [
+   "William B. Thompson",
+   "12 Jun 1871",
+   "First postmaster; listed in 1872 Texas Almanac"
+  ],
+  [
+   "William E. Briggs",
+   "12 Feb 1872",
+   "Succeeded Thompson"
+  ],
+  [
+   "Post Office discontinued",
+   "4 Sep 1874",
+   "Brief closure (~10 months)"
+  ],
+  [
+   "William D. Donaldson",
+   "8 Jul 1875",
+   "Re-established post office"
+  ],
+  [
+   "Arnold L. Seale",
+   "19 Jul 1877",
+   "Brother-in-law of J.A. Head (Basse 2019)"
+  ],
+  [
+   "William D. Donaldson",
+   "8 Oct 1877",
+   "Second term"
+  ],
+  [
+   "Esther M. Jones",
+   "16 May 1881",
+   "Female postmaster during 1880s growth"
+  ],
+  [
+   "Joel R. Wood",
+   "27 Jan 1885",
+   "Served prior to Adams"
+  ],
+  [
+   "James G. Adams",
+   "13 Dec 1886",
+   "Son of J.R. Adams; TSHA also notes store/PO role in 1885"
+  ],
+  [
+   "Gideon M. N. Holton",
+   "14 Aug 1890",
+   "Served 1890-1891"
+  ],
+  [
+   "John L. Brown",
+   "21 Jan 1891",
+   "Also listed for Headsville in 1899 Houston Daily Post"
+  ],
+  [
+   "James P. Truett",
+   "26 Jan 1894",
+   "Store/gin/mill owner; sold store in 1900"
+  ],
+  [
+   "Post Office discontinued",
+   "30 Jun 1905",
+   "Mail transferred to Kosse (Carson thesis says 1910)"
+  ]
+ ],
+ "DISAGREEMENTS": [
+  [
+   "Post office opening",
+   "12 Jun 1871 (Wheat; 1872 Texas Almanac; TSHA)",
+   "By 1880 (Carson 1954 thesis)",
+   "Primary 1872 Almanac confirms 1871 opening."
+  ],
+  [
+   "Post office closing",
+   "30 Jun 1905, mail to Kosse (Wheat; TSHA)",
+   "1910, mail to Kosse then Bald Prairie (Carson 1954)",
+   "Wheat postal records support June 30, 1905."
+  ],
+  [
+   "Adams postmaster initials",
+   "J. G. Adams / Jas. G. Adams (TSHA; Wheat; Basse)",
+   "J. S. Adams (Carson 1954)",
+   "Likely transcription typo in Carson thesis."
+  ],
+  [
+   "J.A. Head's wife's maiden name",
+   "Elizabeth Seale (THC #18002; Basse; 1818 Jones Co. GA marriage record)",
+   "Elizabeth Fields (TSHA Head entry)",
+   "1818 Georgia marriage & Seale family links confirm Seale."
+  ],
+  [
+   "J.A. Head's birthplace",
+   "Oglethorpe Co., GA (TSHA; Find a Grave)",
+   "'Alabama or Georgia' (older TSHA text)",
+   "Georgia (1797) is standard across current sources."
+  ],
+  [
+   "Ebenezer Church founding date",
+   "1865 (THC marker #1374; 41 members, Trinity Assoc.)",
+   "1876 (Ebenezer Church Records 1980, cited by Basse)",
+   "1865 church organization vs. 1876 permanent deed/cemetery start."
+  ],
+  [
+   "Head Cemetery burials relocated",
+   "114 interments (113 individuals + 1 leg; 56 marked) (Basse 2013/2019)",
+   "122 individuals moved (Find a Grave; TXGenWeb)",
+   "Both counts derive from the 2011-13 Luminant relocation."
+  ],
+  [
+   "Site 41RT413 primary function",
+   "Blacksmith shop (Atkins 2011 p. 17 summary of 2007 survey)",
+   "Steam gin/mill + Holmes/Adams store + dipping vat (Atkins 2011 Ch. 13)",
+   "Ch. 13 reflects the 2010-11 excavation & deed chain."
+  ]
+ ],
+ "ALL_SOURCES": [
+  {
+   "cat": "Encyclopedias",
+   "title": "TSHA Handbook of Texas — Headsville, TX",
+   "url": "https://www.tshaonline.org/handbook/entries/headsville-tx",
+   "note": "Main encyclopedia summary: location, PO 1871-1905, 1885/1904/1915 figures."
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "TSHA Handbook of Texas — Head, James A. (1797-1872)",
+   "url": "https://www.tshaonline.org/handbook/entries/head-james-a",
+   "note": "Biography of probable namesake; Texas Ranger, 6th Congress, died at Headsville."
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "Texas Almanac — Headsville Place Page",
+   "url": "https://www.texasalmanac.com/places/headsville",
+   "note": "Coordinates and Robertson County listing."
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "Portal to Texas History — Headsville Place Record (p03421)",
+   "url": "https://texashistory.unt.edu/explore/locations/p03421/",
+   "note": "34 cataloged items tagged to Headsville (patents, topos, census block maps)."
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "Gannett, A Gazetteer of Texas (1904), p. 77",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth5873/m1/84/",
+   "note": "Lists 'Headsville; post village in Robertson County.'"
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "Texas Almanac for 1872 — Post Office List",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth123777/m1/139/",
+   "note": "Confirms 'Headsville ... W B Thompson' by 1872."
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "Texas Almanac 1996-1997, p. 297",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth162514/m1/297/",
+   "note": "Modern almanac town list entry for Headsville (pop. NA)."
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "GeoNames #4696850 / GNIS 1379913",
+   "url": "https://www.geonames.org/4696850",
+   "note": "Official geographic coordinates 31.2612902, -96.495806."
+  },
+  {
+   "cat": "Encyclopedias",
+   "title": "Roadside Thoughts — Headsville Profile",
+   "url": "https://www.roadsidethoughts.com/tx/headsville-xx-robertson-profile.htm",
+   "note": "Elevation and earliest published map mention (1911 Rand McNally)."
+  },
+  {
+   "cat": "Reports",
+   "title": "Atkins 2011 — NRHP Eligibility Testing of 41RT413 & 8 Limestone Sites (PDF)",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth839171/m2/1/high_res_d/UNT_2016_0025_0020.pdf",
+   "note": "394-page Kosse Mine report: Headsville deed chain, gin/mill, dipping vat, regional kilns."
+  },
+  {
+   "cat": "Reports",
+   "title": "Atkins 2012 — NRHP Testing of 41LT172 & 41LT354 (PDF)",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth839205/m2/1/high_res_d/UNT_2016_0025_0004.pdf",
+   "note": "Limestone County Kosse Mine testing; discusses regional clays, kilns, and Headsville."
+  },
+  {
+   "cat": "Reports",
+   "title": "Basse 2013 — Coffin Hardware Analysis of Head Cemetery (UT Austin MA)",
+   "url": "https://repositories.lib.utexas.edu/items/c3ab2dbe-d592-491a-bc30-a82f21a2b367",
+   "note": "114 Head Cemetery burials, Head family history, J.A. Head portrait, stone photos."
+  },
+  {
+   "cat": "Reports",
+   "title": "Basse 2019 — Dressing the Dead: Head & Adams Cemeteries (UT Austin PhD)",
+   "url": "https://repositories.lib.utexas.edu/items/7ba2a4cc-94cd-4bcf-8cd4-fb2dd431aeb2",
+   "note": "264-page dissertation: Headsville history, Sparks memoir quotes, Hunt & Head portraits, cemetery maps."
+  },
+  {
+   "cat": "Reports",
+   "title": "Luminant Kosse Mine Archaeology Award Press Release",
+   "url": "https://www.luminant.com/luminants-kosse-mine-archaeology-project-preserves-rich-texas-history-recognized-by-historical-commission/",
+   "note": "Documents THC Award of Merit for Kosse Mine / Headsville work (blocks automated requests; confirmed via search)."
+  },
+  {
+   "cat": "Markers",
+   "title": "THC Atlas #5293001374 — Ebenezer Baptist Church & Cemetery",
+   "url": "https://atlas.thc.texas.gov/Details/5293001374",
+   "note": "1986 marker text covering 1865 founding, 210 members in 1897, 1958 disbanding."
+  },
+  {
+   "cat": "Markers",
+   "title": "THC Atlas #5507018002 — James Alfred Head (2014)",
+   "url": "https://atlas.thc.texas.gov/Details/5507018002",
+   "note": "2014 marker at Ebenezer Cemetery noting J.A. Head died at Headsville in 1872."
+  },
+  {
+   "cat": "Markers",
+   "title": "THC Atlas #5395010929 — James Alfred Head (1962)",
+   "url": "https://atlas.thc.texas.gov/Details/5395010929",
+   "note": "Original 1962 granite marker relocated with his grave."
+  },
+  {
+   "cat": "Markers",
+   "title": "THC Atlas #5507014038 — Kimik Kiln (2007)",
+   "url": "https://atlas.thc.texas.gov/Details/5507014038",
+   "note": "Lee Kimik's 1875-83 pottery kiln, sold wares directly to Headsville 1.5 mi S."
+  },
+  {
+   "cat": "Markers",
+   "title": "THC Atlas #5507013624 — King-Williams Cemetery (2006)",
+   "url": "https://atlas.thc.texas.gov/Details/5507013624",
+   "note": "Bardin King, lay minister at Ebenezer and Headsville community leader."
+  },
+  {
+   "cat": "Markers",
+   "title": "HMDB Marker Pages (#293423, #293422, #293424, #201961, #156969)",
+   "url": "https://www.hmdb.org/m.asp?m=293423",
+   "note": "16 verified photographs of Ebenezer church, J.A. Head, Kimik Kiln, and King-Williams markers."
+  },
+  {
+   "cat": "Cemeteries & Genealogy",
+   "title": "Find a Grave — Ebenezer (Headsville) Cemetery #734839",
+   "url": "https://www.findagrave.com/cemetery/734839/ebenezer-cemetery",
+   "note": "783 memorials, GPS 31.26866, -96.50069, and cemetery photos."
+  },
+  {
+   "cat": "Cemeteries & Genealogy",
+   "title": "Find a Grave — Head Cemetery #4134 & Memorial #30366970",
+   "url": "https://www.findagrave.com/cemetery/4134",
+   "note": "Original Head Cemetery GPS 31.27190, -96.47890 and 122-burial relocation note."
+  },
+  {
+   "cat": "Cemeteries & Genealogy",
+   "title": "TXGenWeb Robertson — Ebenezer (Headsville) Cemetery A-H & J-Z",
+   "url": "http://www.countygenweb.com/txrobertson/cemetery/ebenezer_headsvilleA_H.htm",
+   "note": "Full burial transcription, driving directions from SH 7, and October reunion note."
+  },
+  {
+   "cat": "Cemeteries & Genealogy",
+   "title": "TXGenWeb Robertson — Headsville Postmasters (Wheat)",
+   "url": "http://www.countygenweb.com/txrobertson/postmasters.htm",
+   "note": "Complete postal appointments from 12 Jun 1871 to 30 Jun 1905."
+  },
+  {
+   "cat": "Cemeteries & Genealogy",
+   "title": "TXGenWeb Robertson — Carson 1954 Thesis Ch. VI",
+   "url": "http://www.countygenweb.com/txrobertson/Carson_Thesis/carsonchapterVI.htm",
+   "note": "Early Towns chapter including Headsville paragraph and teacher Smith."
+  },
+  {
+   "cat": "Cemeteries & Genealogy",
+   "title": "WikiTree — James Alfred Head (Head-862)",
+   "url": "https://www.wikitree.com/wiki/Head-862",
+   "note": "Children list, GLO muster roll citations, and 16 Aug 2013 reinterment date."
+  },
+  {
+   "cat": "Maps",
+   "title": "LOC — 1889 General Land Office Map of Robertson County",
+   "url": "https://www.loc.gov/item/2012590077/",
+   "note": "Blueprint showing Jarrett Young, C.C. Seal, and A.D. Eason surveys."
+  },
+  {
+   "cat": "Maps",
+   "title": "TSLAC — 1907 USDA Soil Map (#03931) & Highway Maps (1936/40, 1961, 1972)",
+   "url": "https://www.tsl.texas.gov/apps/arc/maps/maplookup/03931",
+   "note": "Historical state archive maps labeling Headsville and Headsville Community."
+  },
+  {
+   "cat": "Maps",
+   "title": "USGS National Map Downloader — Oletha & Kosse East Topos (1954-2022)",
+   "url": "https://apps.nationalmap.gov/downloader/",
+   "note": "8 GeoPDFs downloaded and cropped around Headsville."
+  },
+  {
+   "cat": "Maps",
+   "title": "Robertson County Roads & Commissioner Precincts Map (Jan 2022)",
+   "url": "https://www.co.robertson.tx.us/",
+   "note": "Current county road labels around Headsville, Mitchell Rd, and Hildebrandt Rd."
+  },
+  {
+   "cat": "Patents",
+   "title": "US Patent 233,979 (1880) — Hiram H. Carter of Headsville",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth170061/",
+   "note": "Combined corn and cotton planter; witnessed by W.S. Bryan."
+  },
+  {
+   "cat": "Patents",
+   "title": "US Patent 330,477 (1885) — J.I. Greer, W.M. Harper & J. Greer of Headsville",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth171128/",
+   "note": "Rotary cotton chopper patent filed by Headsville residents."
+  },
+  {
+   "cat": "Patents",
+   "title": "US Patent 451,298 (1891) — William B. Brown of Headsville",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth172683/",
+   "note": "Foot for plow-stocks patent."
+  },
+  {
+   "cat": "Newspapers",
+   "title": "Chronicling America (LOC) — 18 Texas Newspaper Hits (1877-1901)",
+   "url": "https://www.loc.gov/collections/chronicling-america/?q=headsville&fa=location_state:texas",
+   "note": "Militia, mail route, 1887 oil/coal rumors, murder, store sale, obituaries."
+  },
+  {
+   "cat": "Newspapers",
+   "title": "Groesbeck Journal (19 May 2005, p. 9) — Limestone School History",
+   "url": "https://grj.stparchive.com/Archive/GRJ/GRJ05192005p09.php",
+   "note": "Documents community school 'Headsville #65' consolidating into High Prairie #24."
+  }
+ ]
+}
