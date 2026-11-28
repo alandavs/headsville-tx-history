@@ -929,5 +929,19 @@
   "h": 510,
   "tw": 560,
   "th": 291
+ },
+ "kimik/lidar_hillshade_800m_annot.png": {
+  "name": "lidar_hillshade_800m_annot.jpg",
+  "w": 800,
+  "h": 800,
+  "tw": 560,
+  "th": 560
+ },
+ "kimik/topo1966_streams_estimate.png": {
+  "name": "topo1966_streams_estimate.jpg",
+  "w": 1000,
+  "h": 700,
+  "tw": 560,
+  "th": 392
  }
 }

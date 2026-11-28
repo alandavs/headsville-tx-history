@@ -3,6 +3,9 @@
 Sources come from /workspace/headsville-research (summary.md, sources.md, manifest, report texts)."""
 
 U = {  # source URLs
+ 'greer_kimik':'https://texasartisans.mfah.org/digital/collection/p15939coll5/id/5330/',
+ 'rrc_kosse50':'https://www.rrc.texas.gov/media/uriaagb4/kosseminepermit50-online.pdf',
+ 'usgs3dep':'https://www.usgs.gov/3d-elevation-program',
  'tsha':'https://www.tshaonline.org/handbook/entries/headsville-tx',
  'tsha_head':'https://www.tshaonline.org/handbook/entries/head-james-a',
  'almanac':'https://www.texasalmanac.com/places/headsville',
@@ -107,11 +110,11 @@ PLACES = [
       desc='Atkins 2011: “At its peak in the late nineteenth century, the community could claim a gin (41RT416), a drugstore (41RT415), another store (41RT364–possibly a general store), and a blacksmith shop (41RT413). All were clustered along a bend in the ‘Headsville’ Road, just east of its intersection with the old ‘Thornton Road,’ and were surrounded by small farmsteads.” Individual coordinates for 41RT416, 41RT415 and 41RT364 are not published, so this dashed circle only marks the general area around 41RT413 on the bend of old CR 477 — not exact building sites.',
       access='Private / Kosse Mine permit area.',
       sources=[('Atkins 2011 p. 20',U['atkins2011'])], photos=['maps/atkins2011_fig01_project_setting_kosse_mine_41RT413.jpg']),
- dict(id='lt198', name='41LT198 — Kimik Kiln site (Heads Creek)', short='Kimik Kiln site 41LT198', kind='kiln', precision='Approximate', radius=250, lat=31.28273, lon=-96.48883,
-      desc='Lee Kimik’s stoneware kiln and pottery, c.1875–1883: a groundhog kiln with longer and deeper side walls than usual, which Georgeanna Greer saw as an Old World German influence. The 1880 census lists up to 5 workers, full-time production 8 months a year, and about $3,000 of “stone and earthen wares” (Atkins 2011). Atkins 2011 says the kiln was on Heads Creek; its Fig. 2 plots it north of SH 7, about 0.55 mi east-northeast of the roadside marker and about 1.5 mi north of the GNIS point. The position here is estimated from that figure.',
-      access='Private land / Kosse Mine area — no public access. Visit the roadside marker instead.',
-      sources=[('Atkins 2011 (ceramic-industry section, pp. 240–241, Fig. 2)',U['atkins2011']),('THC marker #14038',U['thc_kimik'])],
-      photos=['maps/crop_atkins2011_fig02_headsville_kimik.jpg','maps/atkins2011_fig02_regional_potteries_headsville_kimik_kiln.jpg','images/hmdb_kimik_kiln_marker_1.jpg']),
+ dict(id='lt198', name='41LT198 — Kimik Kiln site (Heads Creek)', short='Kimik Kiln site 41LT198', kind='kiln', precision='Approximate', radius=150, lat=31.28558, lon=-96.49062,
+      desc='Lee Kimik’s stoneware kiln and pottery, c.1875–1883: a groundhog kiln with longer and deeper side walls than usual, which Georgeanna Greer saw as an Old World German influence. The 1880 census lists up to 5 workers, full-time production 8 months a year, and about $3,000 of “stone and earthen wares” (Atkins 2011). Position: Atkins 2011 Fig. 2 (the Kosse Mine consultants’ GIS map) was georeferenced against present-day road lines and gives 31.2856, −96.4906, about 0.5 mi northeast of the roadside marker and 30 m from Heads Creek. Greer’s 1984 notes fit: reached from the Kosse–Marquez road (SH 7), about ½ mile along the creek and then ½ mile east, “just west of the creek channel,” in “mixed hardwood forest.” In current LiDAR the spot is still a wooded block that the mine haul roads loop around. The Kosse Mine permit file lists a 2008 “Site 41LT198 Revisit and Relocation.” Treat the circle (about 150 m) as an estimate, not a surveyed site boundary.',
+      access='Private land inside the Kosse Mine permit area. No public access. Visit the roadside marker instead.',
+      sources=[('Atkins 2011 (pp. 240–241, Fig. 2)',U['atkins2011']),('Greer, notes on a visit to the Kimik site (UTSA-GG-019)',U['greer_kimik']),('RRC Kosse Mine Permit 50 file index, item 33',U['rrc_kosse50']),('USGS 3DEP LiDAR',U['usgs3dep']),('THC marker #14038',U['thc_kimik'])],
+      photos=['maps/crop_atkins2011_fig02_headsville_kimik.jpg','kimik/lidar_hillshade_800m_annot.png','kimik/topo1966_streams_estimate.png','images/hmdb_kimik_kiln_marker_1.jpg']),
  dict(id='rt367', name='41RT367 — Adams Homestead & Cemetery (removed)', short='Adams Homestead & Cemetery', kind='crm', precision='Approximate', radius=250, lat=31.28257, lon=-96.46742,
       desc='Homestead and family cemetery of the Joseph Ross Adams family (Adams family owned most of the land that became Headsville — Atkins 2011). 11 burials were moved to Ebenezer Cemetery. Estimated from Basse 2019 Fig. 1.1: Robertson County side, north of SH 7, above a tributary of Steele Creek.',
       access='Private / Kosse Mine permit area.',
@@ -206,7 +209,7 @@ DISAGREE = [
  ('Ebenezer Church founding','1865 (THC marker)','1876 (church records cited by Basse)'),
  ('Head Cemetery burials moved','114 interments, 56 marked (Basse 2013)','122 (Find a Grave; TXGenWeb)'),
  ('Function of site 41RT413','Blacksmith shop (Atkins 2011 p. 20, summarizing earlier work)','Gin/mill + Holmes store lots + dipping vat (Atkins 2011 Ch. 13 testing & deed research)'),
- ('Kimik Kiln site number','41LT198 (Atkins 2011, 9 mentions)','“41LT98” (wording on the 2007 THC marker)'),
+ ('Kimik Kiln site number','41LT198 (Atkins 2011; the cast marker itself, per the HMDB photo)','“41LT98” (marker text as typed in the THC Atlas)'),
 ]
 
 GAPS = [
